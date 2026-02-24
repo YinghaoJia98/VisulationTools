@@ -9,6 +9,6 @@ VTParameters:
   yawInterval: 10.0
   overallMapDisplayInterval: 2
   exploredAreaDisplayInterval: 1
-  OdoTopic: "/odom"
+  OdoTopic: "/base_pose_ground_truth"
   LaserTopic: "/registered_point_cloud"
   TimeTopic: "/runtime"
